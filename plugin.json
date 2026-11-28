@@ -1,0 +1,12 @@
+{
+  "name": "source-anchor",
+  "displayName": "Source Anchor (防幻觉与来源隔离)",
+  "description": "Locks user-submitted inputs as the immutable core topic, separates user facts from AI hypotheses and unverified or synthetic web content, and prevents long-conversation drift.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "使用 source-anchor 锁定我上面提交的核心主题和约束，作为后续不可篡改的基准",
+    "用 source-anchor 核查我给出的资料与当前结论，区分哪些是我说的、哪些是 AI 推测、哪些来自未核实网络内容",
+    "针对长对话进行一次 anchor 漂移自检，列出所有已锁定的 USER-ANCHOR 与尚未实证的 AI-HYPOTHESIS"
+  ]
+}

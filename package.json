@@ -1,0 +1,37 @@
+{
+  "name": "dsh-source-anchor",
+  "description": "Provenance isolation, immutable user-anchor ledger, and anti-drift skill provider for DeepSeek Harness (DSH).",
+  "version": "1.0.0",
+  "icon": "assets/logo.svg",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-skill",
+    "agent-skill",
+    "anti-hallucination",
+    "provenance",
+    "grounding"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "rules",
+    "skills",
+    "assets",
+    "LICENSE",
+    "README.md",
+    "README.zh.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-skill": "^0.1.0-rc.6 || ^0.2.0-rc.1"
+  }
+}

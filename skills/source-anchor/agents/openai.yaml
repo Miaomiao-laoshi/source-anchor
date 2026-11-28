@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Anchor"
+  short_description: "Lock user ground truth, isolate AI guesses and synthetic web noise, prevent drift"
+  default_prompt: "Use $source-anchor to lock my submitted requirements as USER-ANCHOR and separate verified facts from AI hypotheses."

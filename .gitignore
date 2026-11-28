@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
+anchor_ledger.json
+anchor_ledger.md
+.agents/anchor_ledger.json
+.agents/anchor_ledger.md
+.dsh/anchor_ledger.json
+.dsh/anchor_ledger.md
